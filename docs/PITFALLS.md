@@ -1,6 +1,7 @@
 # 重复踩坑 / 必须保持的约束
 
-> 新增失败路径按[研究记录规范](RESEARCH_STANDARD.md)记录；以下历史经验保留。现行规则以[主规范](LOCALIZATION_STANDARD.md)及其分项文档为准。
+> [!NOTE]
+> 新增失败路径请按 [RESEARCH_STANDARD.md](RESEARCH_STANDARD.md) 记录；本页保留项目开发过程中遇到的关键坑点与约束。现行工程规范见 [LOCALIZATION_STANDARD.md](LOCALIZATION_STANDARD.md)。
 
 ## Windows 资源更新与追加代码段
 
@@ -104,20 +105,19 @@ Tick分发差异是高可信待验证原因，不作为已实测的根因。
 ## 下拉列表翻译不能只改添加项
 
 已补上循环竞技场关卡和高级选项下拉列表的显示、查找与反向回写适配，原始配置值保持不变。此前对应待办由本节更新；159项测试、730项CPU模拟、UCC加载通过，1080p实机切换与保存待验。实现、位置及命令见[设置动态值补漏](SETTINGS_VALUES_FIX.md)。未知标识、设备/API与自定义值仍保留原样。
+
 ## FMV：文件启用位不等于游戏字幕开关
 
-已确认 PlayMovie 会重新调用 SetTrackEnabled；原版 int 语言索引减 3 后不匹配文字轨。
-不能只改 MOV enabled 标志便宣称字幕已启用，也不能把全局语言切成意大利语来换字幕，
-因为音轨选择也使用语言索引。字幕轨、配音与 UI 语言需要分别处理。
+已确认 `PlayMovie` 会重新调用 `SetTrackEnabled`；原版 `int` 语言索引减 3 后不匹配文字轨。
+不能只改 MOV `enabled` 标志便认为字幕已启用，也不能把全局语言切成意大利语来换字幕，因为音轨选择同样依赖语言索引。字幕轨、配音与 UI 语言需要分别处理。
 只读原生打开和 Unicode 回读也不证明实际中文字形显示，详见 [FMV 研究](FMV_SUBTITLES.md)。
 
 ## FMV：BOM、编码元数据和清屏
 
-在旧 QuickTime 真实离屏绘制中确认 BOM-only UTF-16 样本乱码；新样本还需编码属性
-encd=0x100，本次同时设中文 Mac media language=33。不能把现代探针的 Unicode 回读当成字形证明。
-关闭字幕时 GWorld 默认白色背景曾留下白条；RGBBackColor 设黑后同实例 ON/OFF 清除通过。
-详见 [FMV 原生预览](FMV_SUBTITLES.md)。
-# FMV 完整轨道回填的补充陷阱（2026-10-05）
+在旧 QuickTime 真实离屏绘制中确认 BOM-only UTF-16 样本会乱码；新样本还需编码属性 `encd=0x100`，并同步设置中文 Mac media language `33`。不能把现代探针的 Unicode 回读当成旧播放器字形正常的证明。
+关闭字幕时 GWorld 默认白色背景曾留下白条；`RGBBackColor` 设黑后同实例 ON/OFF 清除通过。详见 [FMV 原生预览](FMV_SUBTITLES.md)。
+
+## FMV 完整轨道回填的补充陷阱（2026-10-05）
 
 - Intro 的单描述结构不能代表所有片。Mission_05 有两份描述，必须同步换字体、扩范围，不可仅改第一份，或把正常原片误报坏包。
 - 改文本范围时同时同步 tkhd 高度，否则长句或两行可能被裁切。闭合标点不单独出现在下一行。受控双行测试已通过，游戏完整布局另验。

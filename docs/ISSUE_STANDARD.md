@@ -1,6 +1,7 @@
 # Issue Lifecycle and Evidence Standard
 
-Actual current and historical issues remain in [KNOWN_ISSUES](KNOWN_ISSUES.md). This specification neither closes nor reopens an issue by itself.
+> [!NOTE]
+> Current and historical project issues are tracked in [KNOWN_ISSUES.md](KNOWN_ISSUES.md) and [HISTORICAL_ISSUES.md](HISTORICAL_ISSUES.md). This standard defines lifecycle fields only and does not open or close issues by itself.
 
 ## Independent fields
 

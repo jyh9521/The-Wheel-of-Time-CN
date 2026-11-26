@@ -1,7 +1,7 @@
 # Translation Data Contract
 
-Version 1 is a small reference contract, not a requirement to replace a working PO/TSV/game-specific format.
-An adapter may use another representation if it preserves these semantics and validates them.
+> [!NOTE]
+> Version 1 is a lightweight reference contract, not a requirement to replace an existing working format. An adapter may use another representation as long as it preserves and validates these semantics. Project-specific catalogs remain documented in [TRANSLATING.md](../TRANSLATING.md).
 
 ## Reference JSON
 

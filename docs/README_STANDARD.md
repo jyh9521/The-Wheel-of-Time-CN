@@ -1,6 +1,7 @@
 # README Authoring Standard for AI and Humans
 
-The README is the shortest reliable entry point for its audience, not a development diary or a copy of every technical document.
+> [!NOTE]
+> The README should be the shortest reliable entry point for its primary audience—not a development diary or a duplicate of every technical document.
 
 ## 1. Establish facts before drafting
 

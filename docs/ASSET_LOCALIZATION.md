@@ -1,6 +1,7 @@
-# Fonts, Artwork and Media Localization
+# Fonts, Artwork, and Media Localization
 
-These modules supplement the [data contract](DATA_CONTRACT.md) and [acceptance gates](ACCEPTANCE.md). Select only the modules the game uses.
+> [!NOTE]
+> These modules supplement [DATA_CONTRACT.md](DATA_CONTRACT.md) and [ACCEPTANCE.md](ACCEPTANCE.md). Apply only the modules relevant to this game.
 
 ## 1. Font and dynamic-character coverage
 

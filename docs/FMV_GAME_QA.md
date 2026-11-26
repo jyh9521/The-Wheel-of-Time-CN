@@ -1,6 +1,7 @@
 # 游戏内 FMV 字幕最小验证（2026-10-05）
 
-> 历史开发与测试记录：下述测试数、待办、验收状态和产物名称对应记录时的构建，不代表正式版当前状态。v1.0 已完成完整通关测试且未发现补丁问题；正式文件为 `WoT-CN-v1.0.exe`。当前说明见 [项目主页](../README.md)、[安装说明](PORTABLE_INSTALLER.md)和[显示限制](KNOWN_ISSUES.md)。
+> [!NOTE]
+> 本页为 2026-10-05 的游戏内单句 FMV 字幕验证记录，不代表 v1.0 正式版的当前状态。v1.0（`WoT-CN-v1.0.exe`）已完成完整通关测试，最新说明见 [项目主页](../README.md)、[安装说明](PORTABLE_INSTALLER.md) 与 [显示限制](KNOWN_ISSUES.md)。
 
 ## 先验证游戏，再翻译全片
 
@@ -83,6 +84,7 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File "FULL_REPO_PATH/build/fm
 四项本地事务记录为 MODIFIED_FILE.dll、DIFF_FILE.json、VERIFICATION.txt、可执行 ROLLBACK.sh。
 回滚脚本只输出新的 DLL 验证副本，不写回源游戏或静默改变已准备的测试入口。
 原生 MOV 结构与旧 QuickTime Unicode 编码问题见 [FMV 研究](FMV_SUBTITLES.md)。
-# 正式测试入口更新（2026-10-05）
+
+## 正式测试入口更新（2026-10-05）
 
 已在游戏内确认最小中文样本可以显示。14 段剧情视频的完整字幕已经制作并导入 `build/formal-game`，新的入口是该目录的 LAUNCH_GAME.ps1；单句 `build/fmv-game-qa` 保留为实验记录，不作为正式测试入口。完整范围、当前待确认项和构建命令见 [FMV_FULL_QA.md](FMV_FULL_QA.md)。下文为最小验证阶段的历史记录。

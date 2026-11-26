@@ -1,6 +1,7 @@
 # 工程迁移与高分辨率 QA（2026-10-03）
 
-> 历史开发与测试记录：下述测试数、待办、验收状态和产物名称对应记录时的构建，不代表正式版当前状态。v1.0 已完成完整通关测试且未发现补丁问题；正式文件为 `WoT-CN-v1.0.exe`。当前说明见 [项目主页](../README.md)、[安装说明](PORTABLE_INSTALLER.md)和[显示限制](KNOWN_ISSUES.md)。
+> [!NOTE]
+> 本页为早期开发与测试记录，不代表 v1.0 正式版的当前状态。v1.0（`WoT-CN-v1.0.exe`）已完成完整通关测试且未发现补丁问题，最新说明见 [项目主页](../README.md)、[安装说明](PORTABLE_INSTALLER.md) 与 [显示限制](KNOWN_ISSUES.md)。
 
 ## 当前结论
 
@@ -33,7 +34,7 @@
 
 ## 命令与输入
 
-```
+```powershell
 python -m tools.validate.runtime --game-dir GAME --runtime-dir build/runtime --build-dir build/zh-CN --out build/qa --resolution 1920x1080 --view menu
 ```
 

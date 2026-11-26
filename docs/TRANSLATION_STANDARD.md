@@ -1,9 +1,7 @@
 # Translation Workflow Standard
 
-Use [the data contract](DATA_CONTRACT.md) for fields and states, and [acceptance](ACCEPTANCE.md) for completion claims.
-Language-specific decisions live under `locales/<locale>/`; the included [Chinese style](../locales/zh-CN/STYLE.md) is a personal policy, not generic engine behavior.
-
-Actual catalogs, terminology and project constraints remain in [TRANSLATING](../TRANSLATING.md). This workflow does not replace them.
+> [!NOTE]
+> Refer to [DATA_CONTRACT.md](DATA_CONTRACT.md) for fields and states, [ACCEPTANCE.md](ACCEPTANCE.md) for completion claims, and [TRANSLATING.md](../TRANSLATING.md) for project-specific catalogs and constraints. Language-specific style rules live under `locales/<locale>/` (see [locales/zh-CN/STYLE.md](../locales/zh-CN/STYLE.md)).
 
 ## Translator workflow
 

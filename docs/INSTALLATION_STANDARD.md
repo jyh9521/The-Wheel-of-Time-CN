@@ -1,7 +1,7 @@
-# Installation, Upgrade and Recovery
+# Installation, Upgrade, and Recovery
 
-This specification applies to installers, patch scripts and documented manual installation procedures.
-This document defines requirements; adopting it does not add installer capabilities or verify the existing installer. Acceptance is [G4](ACCEPTANCE.md).
+> [!NOTE]
+> These requirements apply to installers, patch scripts, and documented manual install procedures (acceptance gate [G4](ACCEPTANCE.md)). Adopting this standard does not retroactively alter or re-verify existing installers.
 
 ## 1. Installation manifest
 

@@ -1,7 +1,7 @@
 # Localization Engineering Standard
 
-Revision 2.1, adopted for this existing project on 2026-11-17. This document owns cross-project principles. Specialized documents own their detailed rules.
-Read [migration and applicability](MIGRATION.md) before treating an existing implementation or historical release as conforming to these requirements.
+> [!NOTE]
+> Revision 2.1, adopted on 2026-11-17. This document defines cross-project principles, while specialized documents own their detailed rules. Read [MIGRATION.md](MIGRATION.md) before applying these requirements to historical releases or legacy implementations.
 
 ## 1. Requirement levels and applicability
 

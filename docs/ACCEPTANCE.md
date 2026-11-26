@@ -1,6 +1,7 @@
 # Acceptance and Completion Claims
 
-This is the authority for new test results and completion statements. Existing dated results retain their original scope under [migration rules](MIGRATION.md); document adoption alone neither reruns nor upgrades them.
+> [!NOTE]
+> This specification governs new test records and completion claims. Existing dated results retain their original scope under [MIGRATION.md](MIGRATION.md); adopting this document neither reruns nor upgrades historical evidence.
 
 ## 1. States and evidence
 

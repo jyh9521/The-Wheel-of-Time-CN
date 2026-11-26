@@ -1,6 +1,7 @@
 # Component Inventory and Attribution Standard
 
-The actual terms and authorship remain in [LICENSING](../LICENSING.md) and the existing formal notices. This migration does not replace a license, attribution or redistribution decision.
+> [!NOTE]
+> Governing license terms and authorship remain in [LICENSING.md](../LICENSING.md) and the repository's formal license files. Adopting this standard does not alter any license or redistribution decision.
 
 ## Component and release inventory
 

@@ -1,6 +1,7 @@
 # Build and Reproducibility Standard
 
-This file owns shared build requirements; the actual procedure remains in [BUILDING](../BUILDING.md). Shared identity rules are in [the core standard](LOCALIZATION_STANDARD.md); test gates are in [acceptance](ACCEPTANCE.md).
+> [!NOTE]
+> This document defines shared build requirements; actual project commands live in [BUILDING.md](../BUILDING.md). Shared input-identity rules are in [LOCALIZATION_STANDARD.md](LOCALIZATION_STANDARD.md), and test gates are in [ACCEPTANCE.md](ACCEPTANCE.md).
 
 The project [BUILDING](../BUILDING.md) owns actual game/platform/region/disc/build identities, supported input manifest, locales/adapters, dependency lock, working directory, fonts/hashes/licenses, entry points, output names and reproducibility comparator. Keep those values verified and distinguish historic commands from current ones.
 List external tools by exact version, source, digest and configuration. Include font rasterizer/encoder versions and settings when they affect output.

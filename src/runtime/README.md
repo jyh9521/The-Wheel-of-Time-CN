@@ -1,3 +1,5 @@
-# Optional resource-level subtitle scheduler
+# Optional Resource-Level Subtitle Scheduler
 
-LocaleRuntime/Classes/LocalePlayer.uc inherits the existing AesSedai player and delegates original behavior. It schedules locale-configured cues for one sound. It is an explicitly enabled prototype, not a DLL hook or a default replacement. Build/rollback and unverified in-game compatibility are documented in ../../docs/SUBTITLE_SEGMENTS.md. No compiled package or original game asset is committed.
+`LocaleRuntime/Classes/LocalePlayer.uc` subclasses the original `AesSedai` player class and delegates default behavior while scheduling locale-configured subtitle cues for a single sound event.
+
+This is an opt-in prototype, not a DLL hook or a default replacement. Build/rollback instructions and known compatibility limits are documented in [SUBTITLE_SEGMENTS.md](../../docs/SUBTITLE_SEGMENTS.md). No compiled packages or original game assets are committed here.

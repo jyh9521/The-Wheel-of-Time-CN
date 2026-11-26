@@ -1,6 +1,7 @@
-# Research, Format and Diagnostic Records
+# Research, Format, and Diagnostic Records
 
-Shared recording requirements only; these are not new game findings. Keep actual findings in [TECHNICAL](../TECHNICAL.md), structures in [FILE_FORMATS](FILE_FORMATS.md), and failed approaches in [PITFALLS](PITFALLS.md).
+> [!NOTE]
+> Shared recording guidelines only—not new game findings. Actual findings live in [TECHNICAL.md](../TECHNICAL.md), binary structures in [FILE_FORMATS.md](FILE_FORMATS.md), and lessons learned in [PITFALLS.md](PITFALLS.md).
 
 ## Resource inventory
 
